@@ -1,14 +1,6 @@
-In this page the learning 3.0 moves are explained.
+In this page the learning 3.0 basics are explained.
 
-## Basics
-**Move: Memorize all learning 3.0 principles by means of flash cards**
-
-*I believe that:* memorizing the learning 3.0 values
- 
-*Will result in:* a better understanding of learning 3.0
- 
-*I will have confidence to move on when:* I know by heart all eight values
-
+## Principles
 1. Learn in the real world
 2. Delve only into what is in front of you
 3. Be the protagonist of your learning
