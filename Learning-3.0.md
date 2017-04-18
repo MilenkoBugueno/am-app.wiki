@@ -1,7 +1,7 @@
-In this page the basic points of learning 3.0 are explained.
+In this page the learning 3.0 moves are explained.
 
-## Principles
-**Move: Memorize all learning 3.0 values by means of flash cards**
+## Basics
+**Move: Memorize all learning 3.0 principles by means of flash cards**
 
 *I believe that:* memorizing the learning 3.0 values
  
